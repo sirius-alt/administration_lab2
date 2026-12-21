@@ -1,0 +1,4 @@
+cd ~
+echo "spawn_storm" > .gitignore
+echo "*.txt" >> .gitignore
+echo "*.log" >> .gitignore
